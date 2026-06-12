@@ -1,0 +1,35 @@
+Package: bis620.final
+Type: Package
+Title: bis620.final
+Version: 0.1.0
+Author: Yining Chen, Yufei Deng, Ziqing Ji
+Maintainer: The package maintainer <yining.chen@yale.edu>
+Description: This package allows users to explore clinical trial studies on metastatic colorectal cancer, visualize trends of over time, and carry out statistical analyses on the data.
+License: GPL (>= 2)
+Encoding: UTF-8
+LazyData: true
+LazyDataCompression: xz
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.2.3
+Imports:
+    dplyr,
+    ggplot2,
+    ggalluvial,
+    tidyr,
+    gtsummary,
+    lubridate,
+    pROC,
+    reshape2,
+    scales,
+    tibble,
+    gert
+Suggests: 
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0),
+    vdiffr
+Config/testthat/edition: 3
+Depends: 
+    R (>= 2.10)
+VignetteBuilder: knitr
+URL: https://NickyYiningChen.github.io/bis620.final/
